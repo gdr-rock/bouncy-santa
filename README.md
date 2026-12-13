@@ -1,6 +1,12 @@
-# UTN Bouncy Santa
+# Bouncy Santa
 
 A web dashboard for a Christmas carnival stall. Players enter their name and score from the physical ball game, and can optionally take a festive photo or a seven-second video. The display combines a score leaderboard and a rotating media gallery with QR downloads.
+
+## Interface
+
+![Score entry and photo booth](docs/screenshots/score-entry-and-photo-booth.png)
+
+*Score entry and photo booth — archived interface, cropped for privacy.*
 
 ## How it works
 
