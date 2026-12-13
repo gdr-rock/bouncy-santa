@@ -1,0 +1,1 @@
+CREATE TABLE entries (id TEXT PRIMARY KEY, name TEXT NOT NULL, score INTEGER NOT NULL, media TEXT, mime TEXT, created INTEGER NOT NULL);
